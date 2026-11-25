@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ContactSync: Privacy Policy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="lede">ContactSync · Effective November 25, 2026</p>
+
+  <p>ContactSync is a desktop application that runs on the user's own Windows computer. It copies the user's contacts from their Microsoft&nbsp;365 / Outlook mailbox into their own Google account. This policy explains what data it accesses and what it does with that data.</p>
+
+  <h2>Data ContactSync accesses</h2>
+  <ul>
+    <li><strong>Microsoft&nbsp;365 contacts</strong>: names, email addresses, phone numbers, postal addresses, company details, birthdays, notes, and categories from the signed-in user's own mailbox.</li>
+    <li><strong>Google Contacts</strong>: the contacts and contact labels in the signed-in user's Google account. ContactSync reads them to avoid duplicates, and creates, updates, or deletes only the contacts it created itself.</li>
+    <li><strong>Basic account identity</strong>: the email address and account ID of each signed-in account. ContactSync uses these to confirm it is syncing between the intended accounts.</li>
+  </ul>
+
+  <h2>How the data is used</h2>
+  <p>Contact data is used for one purpose only: keeping the user's Google Contacts in step with their Microsoft&nbsp;365 contacts. ContactSync does not use contact data for advertising, analytics, profiling, or any other purpose, and does not sell or share it.</p>
+
+  <h2>Where the data goes</h2>
+  <ul>
+    <li>Contact data moves directly between Microsoft's and Google's services and the user's computer. There is no ContactSync server, and the developer never receives contact data.</li>
+    <li>ContactSync keeps the following on the user's computer: sync bookkeeping (identifiers and checksums), periodic backups of the user's Google Contacts, and activity logs. Sign-in tokens are stored encrypted, using Windows data protection, for the signed-in Windows user.</li>
+    <li>If the person who set up ContactSync enables it, the app sends a status signal after each sync to a monitoring service (such as healthchecks.io). This signal says only whether the sync succeeded and contains no contact data.</li>
+  </ul>
+
+  <h2>Google user data</h2>
+  <p>ContactSync's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>Removing access and data</h2>
+  <ul>
+    <li>Revoke Google access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    <li>Revoke Microsoft access at <a href="https://myapps.microsoft.com">myapps.microsoft.com</a>, or ask your organization's administrator.</li>
+    <li>Uninstalling ContactSync and deleting its folder (<code>%LOCALAPPDATA%\ContactSync</code>) removes all locally stored data. Contacts already copied into Google stay there until the user deletes them.</li>
+  </ul>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the updated version will be posted on this page with a new effective date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="https://github.com/MrMosesMichael/contactsync-site/issues">open an issue on GitHub</a>.</p>
+
+  <footer><a href="./">ContactSync home</a></footer>
+</main>
+</body>
+</html>
