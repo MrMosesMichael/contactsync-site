@@ -9,24 +9,24 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="lede">ContactSync · Effective November 25, 2026</p>
+  <p class="lede">ContactSync · Effective December 4, 2026</p>
 
-  <p>ContactSync is a desktop application that runs on the user's own Windows computer. It copies the user's contacts from their Microsoft&nbsp;365 / Outlook mailbox into their own Google account. This policy explains what data it accesses and what it does with that data.</p>
+  <p>ContactSync is a desktop application that runs on the user's own Windows computer. It keeps the contacts in the user's Microsoft&nbsp;365 / Outlook mailbox and their own Google account in step, in the direction the user chooses (Outlook to Google, Google to Outlook, or both ways). This policy explains what data it accesses and what it does with that data.</p>
 
   <h2>Data ContactSync accesses</h2>
   <ul>
-    <li><strong>Microsoft&nbsp;365 contacts</strong>: names, email addresses, phone numbers, postal addresses, company details, birthdays, notes, and categories from the signed-in user's own mailbox.</li>
-    <li><strong>Google Contacts</strong>: the contacts and contact labels in the signed-in user's Google account. ContactSync reads them to avoid duplicates, and creates, updates, or deletes only the contacts it created itself.</li>
+    <li><strong>Microsoft&nbsp;365 contacts</strong>: names, email addresses, phone numbers, postal addresses, company details, birthdays, notes, categories, and contact folders from the signed-in user's own mailbox. Depending on the sync direction the user chooses, ContactSync also creates, updates, or deletes contacts there (deleted contacts go to the mailbox's Deleted Items). It changes or deletes only contacts it syncs, plus contacts the user explicitly chooses to merge.</li>
+    <li><strong>Google Contacts</strong>: the contacts and contact labels in the signed-in user's Google account. ContactSync reads them to avoid duplicates, and creates, updates, or deletes only contacts it syncs, plus contacts the user explicitly chooses to merge.</li>
     <li><strong>Basic account identity</strong>: the email address and account ID of each signed-in account. ContactSync uses these to confirm it is syncing between the intended accounts.</li>
   </ul>
 
   <h2>How the data is used</h2>
-  <p>Contact data is used for one purpose only: keeping the user's Google Contacts in step with their Microsoft&nbsp;365 contacts. ContactSync does not use contact data for advertising, analytics, profiling, or any other purpose, and does not sell or share it.</p>
+  <p>Contact data is used for one purpose only: keeping the user's Google Contacts and Microsoft&nbsp;365 contacts in step, as the user has configured. ContactSync does not use contact data for advertising, analytics, profiling, or any other purpose, and does not sell or share it.</p>
 
   <h2>Where the data goes</h2>
   <ul>
     <li>Contact data moves directly between Microsoft's and Google's services and the user's computer. There is no ContactSync server, and the developer never receives contact data.</li>
-    <li>ContactSync keeps the following on the user's computer: sync bookkeeping (identifiers and checksums), periodic backups of the user's Google Contacts, and activity logs. Sign-in tokens are stored encrypted, using Windows data protection, for the signed-in Windows user.</li>
+    <li>ContactSync keeps the following on the user's computer: sync bookkeeping (identifiers and checksums), backups of the user's Google and Microsoft&nbsp;365 contacts taken before ContactSync changes them, and activity logs. Sign-in tokens are stored encrypted, using Windows data protection, for the signed-in Windows user.</li>
     <li>If the person who set up ContactSync enables it, the app sends a status signal after each sync to a monitoring service (such as healthchecks.io). This signal says only whether the sync succeeded and contains no contact data.</li>
   </ul>
 
@@ -37,7 +37,7 @@
   <ul>
     <li>Revoke Google access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
     <li>Revoke Microsoft access at <a href="https://myapps.microsoft.com">myapps.microsoft.com</a>, or ask your organization's administrator.</li>
-    <li>Uninstalling ContactSync and deleting its folder (<code>%LOCALAPPDATA%\ContactSync</code>) removes all locally stored data. Contacts already copied into Google stay there until the user deletes them.</li>
+    <li>Uninstalling ContactSync and deleting its folder (<code>%LOCALAPPDATA%\ContactSync</code>) removes all locally stored data. Contacts already copied into Google or Microsoft&nbsp;365 stay there until the user deletes them.</li>
   </ul>
 
   <h2>Changes</h2>
